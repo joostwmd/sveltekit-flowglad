@@ -1,38 +1,17 @@
-# sv
+# Minimal Starter Using SvelteKit + BetterAuth + Flowglad. 
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+## Broken FLowglad Plugin.
 
-## Creating a project
+As soon as you import the better-auth flowglad plugin 
 
-If you're seeing this, you've probably already done this step. Congrats!
+import { flowgladPlugin } from '@flowglad/server/better-auth';
 
-```sh
-# create a new project in the current directory
-npx sv create
+it breaks the app. In this repo, my better auth configuration is at /src/lib/server/clients/auth/index.ts
 
-# create a new project in my-app
-npx sv create my-app
-```
 
-## Developing
 
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+## Setup
 
-```sh
-npm run dev
-
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
-```
-
-## Building
-
-To create a production version of your app:
-
-```sh
-npm run build
-```
-
-You can preview the production build with `npm run preview`.
-
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+1. Clone this repo
+2. npm i
+3. npm run dev

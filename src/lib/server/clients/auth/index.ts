@@ -6,7 +6,7 @@ import { organization } from "better-auth/plugins"
 import { db } from '../db/index';
 import { ac, member, admin, owner, organizationAdmin } from '../../../clients/auth/permissions';
 
-//this import breaks the app
+// // this import breaks the app
 //import { flowgladPlugin } from '@flowglad/server/better-auth';
 
 
