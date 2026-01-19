@@ -4,7 +4,7 @@ import { getRequestEvent } from "$app/server";
 import { drizzleAdapter } from 'better-auth/adapters/drizzle';
 import { organization } from "better-auth/plugins"
 import { db } from '../db/index';
-import { ac, member, admin, owner, organizationAdmin } from '../../../clients/auth/permissions';
+import { ac, member, admin, owner, organizationAdmin } from '$lib/constants/permissions';
 
 // // this import breaks the app
 //import { flowgladPlugin } from '@flowglad/server/better-auth';

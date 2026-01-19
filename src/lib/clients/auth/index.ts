@@ -1,6 +1,6 @@
 import { createAuthClient } from "better-auth/svelte"; // make sure to import from better-auth/svelte
 import { organizationClient } from "better-auth/client/plugins"
-import { ac, member, admin, owner, organizationAdmin } from "./permissions";
+import { ac, member, admin, owner, organizationAdmin } from "$lib/constants/permissions";
 
 
 export const authClient = createAuthClient({
